@@ -1,0 +1,9 @@
+*.o
+*.a
+*.elf
+*.bin
+*.img
+*.map
+__pycache__/
+.pytest_cache/
+.qodo/
